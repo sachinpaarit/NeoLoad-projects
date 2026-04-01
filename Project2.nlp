@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=Project2
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.3.0
+project.is-open-test-settings-after-upload=false
+project.id=669b4f97-1561-4dc1-a9c9-c5d9ea9fab07
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=/sachinpaarit/NeoLoad-projects

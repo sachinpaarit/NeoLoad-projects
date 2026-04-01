@@ -1,0 +1,32 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="UserPath2">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="9d05d50c-f365-4fdb-8c96-c2ab475e6f62"/>
+        <weighted-embedded-action uid="70cda143-c79f-44ed-946f-0f04ad3bbdc5"/>
+        <weighted-embedded-action uid="6360f9fd-c9f2-4ff6-9936-a1fcd6357551"/>
+        <weighted-embedded-action uid="6a7efdc9-f461-4c83-a6f2-14687b8d8ca1"/>
+        <weighted-embedded-action uid="afdfb6e8-2e72-4edd-b6bc-e8ae6995ba30"/>
+        <weighted-embedded-action uid="018b20d2-e243-4bf1-aa9d-2a123c1a874f"/>
+        <weighted-embedded-action uid="e5e74b98-4c08-40ff-8485-aa5bb8650a70"/>
+        <weighted-embedded-action uid="266e9e3b-4a03-4ee8-8540-08d9b3353a9a"/>
+        <weighted-embedded-action uid="b13a27ef-af2a-46fa-947a-9758e32fc162"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>
