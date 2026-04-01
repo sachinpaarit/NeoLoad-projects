@@ -1,0 +1,171 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/computers"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path1/%resources%/recorded-artifacts/febca683-4828-466f-b648-3af017b52681.zip"
+    slaProfileEnabled="false" thinkTime="1389"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="febca683-4828-466f-b648-3af017b52681">
+    <embedded-action>c33a39eb-8798-4c53-9250-55b45fd5ef99</embedded-action>
+    <embedded-action>fc94b80c-948c-48ca-8f18-7c0e98ff94fd</embedded-action>
+    <embedded-action>0089e0f5-05ab-4cda-8c91-35f150c4cef9</embedded-action>
+    <embedded-action>c320bbaf-bc5c-4143-8f04-dffe53f5b17d</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_aa5d8cd6-463d-464b-8fa6-5280312e3714.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=utf-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/computers" path="/computers" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path1/%resources%/recorded-artifacts/febca683-4828-466f-b648-3af017b52681.zip"
+    recordedResponseCode="200" responseSize="22948"
+    serverUid="imported_demowebshop.tricentis.com"
+    slaProfileEnabled="false" uid="c33a39eb-8798-4c53-9250-55b45fd5ef99" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_95f2ada6-3c8a-4cb0-b19c-5f00c864e3a7.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_95f2ada6-3c8a-4cb0-b19c-5f00c864e3a7.txt</requestContentFileDescription>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="optimizelyEndUserId=oeu1765525349241r0.3600420784466487; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-6a63ac0c57e414e4c8ea479dd4f7bb97; _biz_uid=8963992a6138441cf7d8e7b10b9a39c2; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%2C%22XDomain%22%3A%221%22%7D; optimizelySession=0; Nop.customer=3f3435aa-b785-4f73-8ab8-53a9741c5a1b; __utmz=78382081.1767005469.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); _vwo_uuid_v2=D0676B8F45315CCAD7814EC26E6363192|8ac4dca512acd708316ab03fa85cc2fc; _vwo_uuid=D0676B8F45315CCAD7814EC26E6363192; _vis_opt_s=1%7C; _vis_opt_test_cookie=1; _ga_9D529KRQBF=GS2.1.s1767264386$o1$g0$t1767264425$j21$l0$h0; OptanonAlertBoxClosed=2026-01-14T18:06:19.405Z; _ga_489D1QT6C1=GS2.1.s1769678041$o5$g0$t1769678041$j60$l0$h0; _hjSessionUser_3539777=eyJpZCI6ImZiMjg3NjE1LTAzNGUtNWEyNy1hNmRmLWE4YWYwMTBiNmQ5NSIsImNyZWF0ZWQiOjE3NjcyNjQzODkxMzksImV4aXN0aW5nIjp0cnVlfQ==; _uetvid=21f1be30e6ff11f08a2b9132fd18cdf7|1g6b2x4|1771584515334|1|1|bat.bing.com/p/insights/c/z; _biz_ABTestA=%5B-1356283421%2C475389924%2C-1383024718%2C308889962%2C-590223336%5D; _gcl_au=1.1.1670923837.1773341651; _ga_BQMV2S0RM0=GS2.1.s1773752786$o51$g1$t1773752969$j60$l0$h0; _ga_5VTS3QGX40=GS2.2.s1773856509$o4$g1$t1773856536$j33$l0$h0; __utmc=78382081; apt.uid=AP-EZ7EPHK4AIVE-2-1774523235945-11134643.0.2.cd926128-af5c-4596-84b2-7c06aee836fa; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Mar+26+2026+18%3A53%3A15+GMT%2B0530+(India+Standard+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;consentId=951e76da-2b9f-4d6d-a069-b48d25d3b608&amp;interactionCount=2&amp;landingPath=NotLandingPage&amp;groups=C0001%3A1%2CC0003%3A1%2CBG1%3A1%2CC0002%3A1%2CC0005%3A1%2CC0004%3A1&amp;AwaitingReconsent=false&amp;geolocation=IN%3BMH; _biz_nA=37; _biz_pendingA=%5B%5D; _clck=i96t5y%5E2%5Eg4r%5E0%5E2168; _gid=GA1.2.1102694803.1774794211; ajs_anonymous_id=%22b06da152-2688-4211-a307-a1f1a9bc92db%22; _ga_4GZTBFVFZ1=GS2.2.s1774983675$o3$g1$t1774983676$j59$l0$h0; _ga=GA1.1.608998299.1764581973; _ga_65NTGYMYHS=GS2.1.s1775030587$o303$g1$t1775030729$j60$l0$h0; ARRAffinity=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; ARRAffinitySameSite=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; __utma=78382081.608998299.1764581973.1774432053.1775031587.7; __utmt=1; __utmb=78382081.9.10.1775031587"/>
+    <header name="Host" value="demowebshop.tricentis.com"/>
+    <header name="Referer" value="https://demowebshop.tricentis.com/books"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;146&quot;, &quot;Not-A.Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;146&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="document"/>
+    <header name="Sec-Fetch-Mode" value="navigate"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Fetch-User" value="?1"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Content-Length: 5469&#xd;
+Content-Type: text/html; charset=utf-8&#xd;
+Date: Wed, 01 Apr 2026 08:25:43 GMT&#xd;
+Server: Microsoft-IIS/10.0&#xd;
+Cache-Control: private&#xd;
+Content-Encoding: gzip&#xd;
+Set-Cookie: Nop.customer=3f3435aa-b785-4f73-8ab8-53a9741c5a1b; expires=Thu, 01-Apr-2027 08:25:43 GMT; path=/; HttpOnly&#xd;
+Vary: Accept-Encoding&#xd;
+X-AspNetMvc-Version: 5.2&#xd;
+X-AspNet-Version: 4.0.30319&#xd;
+X-Powered-By: ASP.NET</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/content/images/thumbs/0000003_desktops_125.jpg"
+    path="/content/images/thumbs/0000003_desktops_125.jpg" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path1/%resources%/recorded-artifacts/febca683-4828-466f-b648-3af017b52681.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="imported_demowebshop.tricentis.com"
+    slaProfileEnabled="false" uid="fc94b80c-948c-48ca-8f18-7c0e98ff94fd" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_2b747173-bb2f-413b-9241-287c93a62c34.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="optimizelyEndUserId=oeu1765525349241r0.3600420784466487; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-6a63ac0c57e414e4c8ea479dd4f7bb97; _biz_uid=8963992a6138441cf7d8e7b10b9a39c2; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%2C%22XDomain%22%3A%221%22%7D; optimizelySession=0; Nop.customer=3f3435aa-b785-4f73-8ab8-53a9741c5a1b; __utmz=78382081.1767005469.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); _vwo_uuid_v2=D0676B8F45315CCAD7814EC26E6363192|8ac4dca512acd708316ab03fa85cc2fc; _vwo_uuid=D0676B8F45315CCAD7814EC26E6363192; _vis_opt_s=1%7C; _vis_opt_test_cookie=1; _ga_9D529KRQBF=GS2.1.s1767264386$o1$g0$t1767264425$j21$l0$h0; OptanonAlertBoxClosed=2026-01-14T18:06:19.405Z; _ga_489D1QT6C1=GS2.1.s1769678041$o5$g0$t1769678041$j60$l0$h0; _hjSessionUser_3539777=eyJpZCI6ImZiMjg3NjE1LTAzNGUtNWEyNy1hNmRmLWE4YWYwMTBiNmQ5NSIsImNyZWF0ZWQiOjE3NjcyNjQzODkxMzksImV4aXN0aW5nIjp0cnVlfQ==; _uetvid=21f1be30e6ff11f08a2b9132fd18cdf7|1g6b2x4|1771584515334|1|1|bat.bing.com/p/insights/c/z; _biz_ABTestA=%5B-1356283421%2C475389924%2C-1383024718%2C308889962%2C-590223336%5D; _gcl_au=1.1.1670923837.1773341651; _ga_BQMV2S0RM0=GS2.1.s1773752786$o51$g1$t1773752969$j60$l0$h0; _ga_5VTS3QGX40=GS2.2.s1773856509$o4$g1$t1773856536$j33$l0$h0; __utmc=78382081; apt.uid=AP-EZ7EPHK4AIVE-2-1774523235945-11134643.0.2.cd926128-af5c-4596-84b2-7c06aee836fa; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Mar+26+2026+18%3A53%3A15+GMT%2B0530+(India+Standard+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;consentId=951e76da-2b9f-4d6d-a069-b48d25d3b608&amp;interactionCount=2&amp;landingPath=NotLandingPage&amp;groups=C0001%3A1%2CC0003%3A1%2CBG1%3A1%2CC0002%3A1%2CC0005%3A1%2CC0004%3A1&amp;AwaitingReconsent=false&amp;geolocation=IN%3BMH; _biz_nA=37; _biz_pendingA=%5B%5D; _clck=i96t5y%5E2%5Eg4r%5E0%5E2168; _gid=GA1.2.1102694803.1774794211; ajs_anonymous_id=%22b06da152-2688-4211-a307-a1f1a9bc92db%22; _ga_4GZTBFVFZ1=GS2.2.s1774983675$o3$g1$t1774983676$j59$l0$h0; _ga=GA1.1.608998299.1764581973; _ga_65NTGYMYHS=GS2.1.s1775030587$o303$g1$t1775030729$j60$l0$h0; ARRAffinity=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; ARRAffinitySameSite=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; __utma=78382081.608998299.1764581973.1774432053.1775031587.7; __utmt=1; __utmb=78382081.9.10.1775031587"/>
+    <header name="Host" value="demowebshop.tricentis.com"/>
+    <header name="Referer" value="https://demowebshop.tricentis.com/computers"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;146&quot;, &quot;Not-A.Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;146&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Content-Length: 2840&#xd;
+Content-Type: image/jpeg&#xd;
+Date: Wed, 01 Apr 2026 08:25:43 GMT&#xd;
+Server: Microsoft-IIS/10.0&#xd;
+Accept-Ranges: bytes&#xd;
+Cache-Control: max-age=2073600&#xd;
+ETag: "f39457dba92d21:0"&#xd;
+Last-Modified: Tue, 30 Aug 2016 10:32:49 GMT&#xd;
+X-Powered-By: ASP.NET</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/content/images/thumbs/0000232_notebooks_125.png"
+    path="/content/images/thumbs/0000232_notebooks_125.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path1/%resources%/recorded-artifacts/febca683-4828-466f-b648-3af017b52681.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="imported_demowebshop.tricentis.com"
+    slaProfileEnabled="false" uid="0089e0f5-05ab-4cda-8c91-35f150c4cef9" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_8f06db16-d580-4c87-a9f5-b166fbf25bd9.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="optimizelyEndUserId=oeu1765525349241r0.3600420784466487; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-6a63ac0c57e414e4c8ea479dd4f7bb97; _biz_uid=8963992a6138441cf7d8e7b10b9a39c2; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%2C%22XDomain%22%3A%221%22%7D; optimizelySession=0; Nop.customer=3f3435aa-b785-4f73-8ab8-53a9741c5a1b; __utmz=78382081.1767005469.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); _vwo_uuid_v2=D0676B8F45315CCAD7814EC26E6363192|8ac4dca512acd708316ab03fa85cc2fc; _vwo_uuid=D0676B8F45315CCAD7814EC26E6363192; _vis_opt_s=1%7C; _vis_opt_test_cookie=1; _ga_9D529KRQBF=GS2.1.s1767264386$o1$g0$t1767264425$j21$l0$h0; OptanonAlertBoxClosed=2026-01-14T18:06:19.405Z; _ga_489D1QT6C1=GS2.1.s1769678041$o5$g0$t1769678041$j60$l0$h0; _hjSessionUser_3539777=eyJpZCI6ImZiMjg3NjE1LTAzNGUtNWEyNy1hNmRmLWE4YWYwMTBiNmQ5NSIsImNyZWF0ZWQiOjE3NjcyNjQzODkxMzksImV4aXN0aW5nIjp0cnVlfQ==; _uetvid=21f1be30e6ff11f08a2b9132fd18cdf7|1g6b2x4|1771584515334|1|1|bat.bing.com/p/insights/c/z; _biz_ABTestA=%5B-1356283421%2C475389924%2C-1383024718%2C308889962%2C-590223336%5D; _gcl_au=1.1.1670923837.1773341651; _ga_BQMV2S0RM0=GS2.1.s1773752786$o51$g1$t1773752969$j60$l0$h0; _ga_5VTS3QGX40=GS2.2.s1773856509$o4$g1$t1773856536$j33$l0$h0; __utmc=78382081; apt.uid=AP-EZ7EPHK4AIVE-2-1774523235945-11134643.0.2.cd926128-af5c-4596-84b2-7c06aee836fa; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Mar+26+2026+18%3A53%3A15+GMT%2B0530+(India+Standard+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;consentId=951e76da-2b9f-4d6d-a069-b48d25d3b608&amp;interactionCount=2&amp;landingPath=NotLandingPage&amp;groups=C0001%3A1%2CC0003%3A1%2CBG1%3A1%2CC0002%3A1%2CC0005%3A1%2CC0004%3A1&amp;AwaitingReconsent=false&amp;geolocation=IN%3BMH; _biz_nA=37; _biz_pendingA=%5B%5D; _clck=i96t5y%5E2%5Eg4r%5E0%5E2168; _gid=GA1.2.1102694803.1774794211; ajs_anonymous_id=%22b06da152-2688-4211-a307-a1f1a9bc92db%22; _ga_4GZTBFVFZ1=GS2.2.s1774983675$o3$g1$t1774983676$j59$l0$h0; _ga=GA1.1.608998299.1764581973; _ga_65NTGYMYHS=GS2.1.s1775030587$o303$g1$t1775030729$j60$l0$h0; ARRAffinity=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; ARRAffinitySameSite=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; __utma=78382081.608998299.1764581973.1774432053.1775031587.7; __utmt=1; __utmb=78382081.9.10.1775031587"/>
+    <header name="Host" value="demowebshop.tricentis.com"/>
+    <header name="Referer" value="https://demowebshop.tricentis.com/computers"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;146&quot;, &quot;Not-A.Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;146&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Content-Length: 7335&#xd;
+Content-Type: image/png&#xd;
+Date: Wed, 01 Apr 2026 08:25:43 GMT&#xd;
+Server: Microsoft-IIS/10.0&#xd;
+Accept-Ranges: bytes&#xd;
+Cache-Control: max-age=2073600&#xd;
+ETag: "3e43a72551dd61:0"&#xd;
+Last-Modified: Tue, 28 Apr 2020 12:06:27 GMT&#xd;
+X-Powered-By: ASP.NET</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/content/images/thumbs/0000005_accessories_125.jpg"
+    path="/content/images/thumbs/0000005_accessories_125.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path1/%resources%/recorded-artifacts/febca683-4828-466f-b648-3af017b52681.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="imported_demowebshop.tricentis.com"
+    slaProfileEnabled="false" uid="c320bbaf-bc5c-4143-8f04-dffe53f5b17d" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_e38da6ad-4399-4597-bef9-cdc7a793909d.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="optimizelyEndUserId=oeu1765525349241r0.3600420784466487; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-6a63ac0c57e414e4c8ea479dd4f7bb97; _biz_uid=8963992a6138441cf7d8e7b10b9a39c2; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%2C%22XDomain%22%3A%221%22%7D; optimizelySession=0; Nop.customer=3f3435aa-b785-4f73-8ab8-53a9741c5a1b; __utmz=78382081.1767005469.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); _vwo_uuid_v2=D0676B8F45315CCAD7814EC26E6363192|8ac4dca512acd708316ab03fa85cc2fc; _vwo_uuid=D0676B8F45315CCAD7814EC26E6363192; _vis_opt_s=1%7C; _vis_opt_test_cookie=1; _ga_9D529KRQBF=GS2.1.s1767264386$o1$g0$t1767264425$j21$l0$h0; OptanonAlertBoxClosed=2026-01-14T18:06:19.405Z; _ga_489D1QT6C1=GS2.1.s1769678041$o5$g0$t1769678041$j60$l0$h0; _hjSessionUser_3539777=eyJpZCI6ImZiMjg3NjE1LTAzNGUtNWEyNy1hNmRmLWE4YWYwMTBiNmQ5NSIsImNyZWF0ZWQiOjE3NjcyNjQzODkxMzksImV4aXN0aW5nIjp0cnVlfQ==; _uetvid=21f1be30e6ff11f08a2b9132fd18cdf7|1g6b2x4|1771584515334|1|1|bat.bing.com/p/insights/c/z; _biz_ABTestA=%5B-1356283421%2C475389924%2C-1383024718%2C308889962%2C-590223336%5D; _gcl_au=1.1.1670923837.1773341651; _ga_BQMV2S0RM0=GS2.1.s1773752786$o51$g1$t1773752969$j60$l0$h0; _ga_5VTS3QGX40=GS2.2.s1773856509$o4$g1$t1773856536$j33$l0$h0; __utmc=78382081; apt.uid=AP-EZ7EPHK4AIVE-2-1774523235945-11134643.0.2.cd926128-af5c-4596-84b2-7c06aee836fa; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Mar+26+2026+18%3A53%3A15+GMT%2B0530+(India+Standard+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;consentId=951e76da-2b9f-4d6d-a069-b48d25d3b608&amp;interactionCount=2&amp;landingPath=NotLandingPage&amp;groups=C0001%3A1%2CC0003%3A1%2CBG1%3A1%2CC0002%3A1%2CC0005%3A1%2CC0004%3A1&amp;AwaitingReconsent=false&amp;geolocation=IN%3BMH; _biz_nA=37; _biz_pendingA=%5B%5D; _clck=i96t5y%5E2%5Eg4r%5E0%5E2168; _gid=GA1.2.1102694803.1774794211; ajs_anonymous_id=%22b06da152-2688-4211-a307-a1f1a9bc92db%22; _ga_4GZTBFVFZ1=GS2.2.s1774983675$o3$g1$t1774983676$j59$l0$h0; _ga=GA1.1.608998299.1764581973; _ga_65NTGYMYHS=GS2.1.s1775030587$o303$g1$t1775030729$j60$l0$h0; ARRAffinity=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; ARRAffinitySameSite=48768a3b039304e9b1fa7ae91a032ba86cf010beddc152b2be007691832f4002; __utma=78382081.608998299.1764581973.1774432053.1775031587.7; __utmt=1; __utmb=78382081.9.10.1775031587"/>
+    <header name="Host" value="demowebshop.tricentis.com"/>
+    <header name="Referer" value="https://demowebshop.tricentis.com/computers"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;146&quot;, &quot;Not-A.Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;146&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Content-Length: 3765&#xd;
+Content-Type: image/jpeg&#xd;
+Date: Wed, 01 Apr 2026 08:25:43 GMT&#xd;
+Server: Microsoft-IIS/10.0&#xd;
+Accept-Ranges: bytes&#xd;
+Cache-Control: max-age=2073600&#xd;
+ETag: "36f497dba92d21:0"&#xd;
+Last-Modified: Tue, 30 Aug 2016 10:32:50 GMT&#xd;
+X-Powered-By: ASP.NET</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
